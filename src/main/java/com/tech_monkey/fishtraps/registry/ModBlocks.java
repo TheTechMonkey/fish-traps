@@ -10,7 +10,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 
@@ -29,7 +29,7 @@ public final class ModBlocks {
                     .setId(FISH_TRAP_KEY)
                     .mapColor(MapColor.WOOD)
                     .strength(1.5F)
-                    .sound(SoundType.WOOD)
+                    .sound(BlockSoundSets.WOOD)
                     .noOcclusion())
     );
 

@@ -8,6 +8,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.Holder;
 import net.minecraft.core.NonNullList;
+import net.minecraft.core.particles.BubbleColumnUpParticleOptions;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -254,7 +255,7 @@ public class FishTrapBlockEntity extends BlockEntity implements WorldlyContainer
     }
 
     private void spawnBubbles(ServerLevel level) {
-        level.sendParticles(ParticleTypes.BUBBLE_COLUMN_UP,
+        level.sendParticles(BubbleColumnUpParticleOptions.HALF_POP,
                 this.worldPosition.getX() + 0.5,
                 this.worldPosition.getY() + 0.9,
                 this.worldPosition.getZ() + 0.5,

@@ -40,7 +40,7 @@ public class FishTrapScreenHandler extends AbstractContainerMenu {
         int index = FishTrapBlockEntity.OUTPUT_START;
         for (int row = 0; row < 3; row++) {
             for (int col = 0; col < 3; col++) {
-                this.addSlot(new Slot(container, index++, OUT_X + col * 18, OUT_Y + row * 18) {
+                this.addSlot(new Slot(container, index++, OUT_X + col * 18, OUT_Y + row * 18, Slot.Section.CONTAINER) {
                     @Override
                     public boolean mayPlace(ItemStack stack) {
                         return false;
@@ -52,12 +52,12 @@ public class FishTrapScreenHandler extends AbstractContainerMenu {
         int inventoryY = 84;
         for (int row = 0; row < 3; row++) {
             for (int col = 0; col < 9; col++) {
-                this.addSlot(new Slot(playerInventory, col + row * 9 + 9, 8 + col * 18, inventoryY + row * 18));
+                this.addSlot(new Slot(playerInventory, col + row * 9 + 9, 8 + col * 18, inventoryY + row * 18, Slot.Section.INVENTORY));
             }
         }
         int hotbarY = inventoryY + 58;
         for (int col = 0; col < 9; col++) {
-            this.addSlot(new Slot(playerInventory, col, 8 + col * 18, hotbarY));
+            this.addSlot(new Slot(playerInventory, col, 8 + col * 18, hotbarY, Slot.Section.HOTBAR));
         }
 
         this.addDataSlots(data);

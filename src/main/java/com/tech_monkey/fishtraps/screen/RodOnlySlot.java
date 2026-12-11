@@ -7,7 +7,7 @@ import net.minecraft.world.item.Items;
 
 public class RodOnlySlot extends Slot {
     public RodOnlySlot(Container container, int index, int x, int y) {
-        super(container, index, x, y);
+        super(container, index, x, y, Slot.Section.INPUT);
     }
 
     @Override
